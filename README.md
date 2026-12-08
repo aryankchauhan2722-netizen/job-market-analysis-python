@@ -2,6 +2,15 @@
 
 **An Academic Data Science & Machine Learning Project**
 
+# AI & Data Science Job Market Analysis
+
+## 🚀 Live Project
+
+[![Open in NBViewer](https://img.shields.io/badge/Open%20in-NBViewer-orange?logo=jupyter)](https://nbviewer.org/github/aryankchauhan2722-netizen/job-market-analysis-python/blob/main/Ai_Data_Science_job_analysis.ipynb)
+
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/aryankchauhan2722-netizen/job-market-analysis-python/main?urlpath=lab/tree/Ai_Data_Science_job_analysis.ipynb)
+
+
 ## Project Overview
 
 This project focuses on analyzing the AI and Data Science job market using Python and Machine Learning techniques. It explores salary trends, experience levels, job roles, employment types, remote work patterns, and company characteristics.
